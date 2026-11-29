@@ -153,25 +153,27 @@ Within the design of the GSC, we create multi-microphone mixtures. We will show 
 The video shows a 30-second restaurant scene with progressive noise reduction on a 4-microphone end-fire array mounted on a KEMAR-style head + VR headset.  
 All recordings are sampled or resampled at $f_s = 16$ kHz, bit depth = 32 bits.
 
-**Source material**
-- Clean speech: LibriSpeech — `xxxx.wav`
+### Source material
+- Clean speech: LibriSpeech — `audio/174_84280_libri_35s.wav`
 - Binaural ambient noise: `yyyy.wav` (restaurant recording)
 
 The mixture was generated at a nominal SNR of +3 dB.  
-Four 4-channel recordings are provided in the `audio/` folder:
-- `mixture_snr3.wav` — raw 4-channel mixture (SNR ≈ +3 dB)
-- `mic1.wav` — microphone 1 only
-- `mvdr.wav` — static MVDR beamformer output
-- `gsc.wav` — pseudo-GSC output
-
+Raw 4-channel mixture (SNR ≈ +3 dB) are provided in the `audio/` folder:
+- `audio/restau_mix_mic1.wav`
+- `audio/restau_mix_mic2.wav`
+- `audio/restau_mix_mic3.wav`
+- `audio/restau_mix_mic4.wav`
+  
 Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB.
 
-**Post-processed recordings**
-- Microphone 1: `mic1.wav`
-- MVDR beamforming: `mvdr.wav`
-- Pseudo-GSC: `gsc.wav`  
+
+### Post-processed recordings
+- microphone 1 only:  `audio/restau_mix_mic1.wav`
+- static MVDR beamformer output: `audio/MVDR_beamforming_v001.wav`
+- pseudo-GSC output: `audio/GSC_out_v001.wav`
   (The internal noise reference channel used by the adaptive canceller is not released in this version.)
 
+###  video 
 
 **0:00 – 0:10 | Raw microphone 1**
 Only microphone 1 is active. Omnidirectional capture: speech + full restaurant noise (cocktail-party type).
