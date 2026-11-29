@@ -123,7 +123,7 @@ The acoustic scene can be rotated in discrete angular steps (e.g. 15° or 30°) 
 
 This approach multiplies the amount of realistic multi-channel data available for training beamforming or neural enhancement models without requiring new BEM computations.
 
-The data augmentation approach for rotating the 3D field is currently under development. It will not be based on Ambisonics or any other standard spatial audio method, but on a custom technology.
+The data augmentation approach for rotating the 3D field **is currently under development**. It will not be based on Ambisonics or any other standard spatial audio method, but on a custom technology.
 
 ### Speech Audio Clips
 
@@ -134,8 +134,6 @@ For the current end-fire array, the speech source is placed 1 m in front of the 
 
 The speech signals are projected onto the four microphones using the corresponding Mesh2HRTF transfer functions, then mixed with the auralized ambient noise at controlled SNRs.  
 The resulting 4-channel mixtures are provided in the `audio/` folder (see Contents).
-
-
 
 ---
 
