@@ -150,7 +150,8 @@ Within the design of the GSC, we create multi-microphone mixtures. We will show 
 
 ## Auralization and Beamforming Illustration
 
-The video shows a 30-second restaurant scene with progressive noise reduction on a 4-microphone end-fire array mounted on a KEMAR-style head + VR headset.
+The video shows a 30-second restaurant scene with progressive noise reduction on a 4-microphone end-fire array mounted on a KEMAR-style head + VR headset.  
+All recordings are sampled or resampled at $f_s = 16$ kHz, bit depth = 32 bits.
 
 **Source material**
 - Clean speech: LibriSpeech — `xxxx.wav`
@@ -168,7 +169,8 @@ Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB
 **Post-processed recordings**
 - Microphone 1: `mic1.wav`
 - MVDR beamforming: `mvdr.wav`
-- Pseudo-GSC: `gsc.wav`
+- Pseudo-GSC: `gsc.wav`  
+  (The internal noise reference channel used by the adaptive canceller is not released in this version.)
 
 
 **0:00 – 0:10 | Raw microphone 1**
