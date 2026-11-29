@@ -1,24 +1,4 @@
 <div align="center">
-<h1>KEMAR + VR Headset <br>  Multi-microphone Auralization Dataset</h1>
-</div>
-<br>
-
-**Dr. Stéphane Dedieu**  
-Applied Mathematics | Digital Signal Processing | ML  
-November 2026  
-
-<a href="https://www.linkedin.com/in/sdedieu/">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="30" height="30">
-</a>
-
-<br>
-<br>
-
-**Under construction  26-11-2026**.... 
-
-
-
-<div align="center">
 <h1>KEMAR + VR Headset<br>Multi-microphone Auralization Dataset</h1>
 </div>
 
