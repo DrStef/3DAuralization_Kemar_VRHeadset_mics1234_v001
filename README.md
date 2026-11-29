@@ -155,9 +155,9 @@ All recordings are sampled or resampled at $f_s = 16$ kHz, bit depth = 32 bits.
 
 ### Source material
 - Clean speech: LibriSpeech — `audio/174_84280_libri_35s.wav`
-- Binaural ambient noise: `yyyy.wav` (restaurant recording)
+- Binaural ambient noise: `audio/364823_kev_durr_restau_binaural_16kHz_35s.wav` (restaurant recording, truncated ~35s)
 
-The mixture was generated at a nominal SNR of +3 dB.  
+30s mixtures were generated at a nominal SNR of +3 dB.  
 Raw 4-channel mixture (SNR ≈ +3 dB) are provided in the `audio/` folder:
 - `audio/restau_mix_mic1.wav`
 - `audio/restau_mix_mic2.wav`
