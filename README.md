@@ -173,7 +173,9 @@ Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB
 - pseudo-GSC output: `audio/GSC_out_v001.wav`
   (The internal noise reference channel used by the adaptive canceller is not released in this version.)
 
-###  video 
+###  Video 
+
+[Demo video (mic1 → MVDR → pseudo-GSC)](pictures/video.mp4)
 
 **0:00 – 0:10 | Raw microphone 1**
 Only microphone 1 is active. Omnidirectional capture: speech + full restaurant noise (cocktail-party type).
