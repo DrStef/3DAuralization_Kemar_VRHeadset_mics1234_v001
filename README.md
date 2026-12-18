@@ -175,13 +175,18 @@ Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB
 
 ###  Video 
 
-Demo
+**Demo**
+
+<div align="center">
 
 [![KEMAR VR Endfire Beamforming Demo (30s)](https://img.youtube.com/vi/D1eJ0bj9GiY/hqdefault.jpg)](https://youtu.be/D1eJ0bj9GiY)
 
-30s endfire array comparison on a KEMAR / VR setup (`0:00–0:10` raw `mic1`, `0:10–0:20` static `MVDR` BEM-derived FIR, `0:20–0:30` `pseudo-GSC` adaptive blocking/NC).
+*30s endfire array comparison on a KEMAR / VR setup (`0:00–0:10` raw `mic1`, `0:10–0:20` static `MVDR` BEM-derived FIR, `0:20–0:30` `pseudo-GSC` adaptive blocking/NC).*
 
-Download: 
+</div>
+
+**Download the video**: 
+
 [Demo video (mic1 → MVDR → pseudo-GSC)](video/KEMAR_VR_Endfire_Beamforming_Demo_30s.mp4)
 
 **0:00 – 0:10 | Raw microphone 1**
