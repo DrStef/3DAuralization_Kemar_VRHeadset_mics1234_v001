@@ -197,7 +197,7 @@ Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB
 
 </div>
 
-MVDR already provides a substantial improvement in both perceptual quality (PESQ/STOI) and Word Error Rate (WER) for automatic speech recognition (ASR), while the pseudo-GSC delivers a further clear gain—most notably in perceptual quality and transcription accuracy.
+MVDR already provides a substantial improvement in both perceptual quality (PESQ/STOI) and Word Error Rate (WER) for automatic speech recognition (ASR), while the pseudo-GSC delivers a further clear gain, most notably in perceptual quality and transcription accuracy.
 
 **Download the video**: 
 
