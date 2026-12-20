@@ -185,6 +185,20 @@ Over the 30 s clip the instantaneous SNR varies between approximately 0 and 6 dB
 
 </div>
 
+**Results**
+
+<div align="center">
+  
+| Signal | PESQ | STOI | WER |
+| :--- | :---: | :---: | :---: |
+| `mic1` | 1.11 | 0.709 | 0.324 |
+| `MVDR` | 1.87 | 0.898 | 0.042 |
+| `pseudo-GSC` | **2.41** | **0.899** | **0.028** |
+
+</div>
+
+MVDR already provides a substantial improvement in both perceptual quality (PESQ/STOI) and Word Error Rate (WER) for automatic speech recognition (ASR), while the pseudo-GSC delivers a further clear gain—most notably in perceptual quality and transcription accuracy.
+
 **Download the video**: 
 
 [Demo video (mic1 → MVDR → pseudo-GSC)](video/KEMAR_VR_Endfire_Beamforming_Demo_30s.mp4)
